@@ -1,0 +1,5 @@
+#!/usr/bin/env ruby
+require_relative "../lib/sub_strings"
+
+dictionary = %w[below down go going horn how howdy it i low own part partner sit]
+p sub_strings("Howdy partner, sit down! How's it going?", dictionary)
